@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    text-align: center;
+}
+.title{
+    background-color: gray;
+    padding: 15px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+.card{
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,1);
+}
+.tag{
+    background-color: red;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    float: right;
+    margin-bottom: 10px;
+}
+.card h2 {
+    color: skyblue;
+    margin: 10px;
+    
+}
+button{
+    border-radius:30px ;
+    background-color: rgb(19, 137, 164);
+    width: 100%;
+    cursor: pointer;
+}
+.card h3{
+    font-size: 18px;
+    margin: 10px;
+}
+.card p{
+    font-size: 14px;
+    color: gray;
+    height: 50px;
+}
+.card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+table {
+    width: 100%;
+    margin: 0 auto;
+    border-spacing: 0;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.5);
+}
+
+th {
+    background: #007bff;
+    padding: 12px;
+    color: white;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid black;
+}
+
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
+
